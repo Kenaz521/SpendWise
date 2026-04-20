@@ -7,14 +7,16 @@ This is my first project, an AI-powered personal finance tracker built with Reac
 
 SpendWise evolved from a vanilla JavaScript Expense Tracker I built from scratch earlier. 
 <br><br>
-<img width="400" height="350" alt="sc1" src="https://github.com/user-attachments/assets/2ec56149-8f4f-400a-ba56-1c17678203b4" />
-<img width="400" height="350" alt="sc2" src="https://github.com/user-attachments/assets/7a96ae87-3024-498b-9890-839048fa7392" />
+<img width="800" height="700" alt="sc1" src="https://github.com/user-attachments/assets/2ec56149-8f4f-400a-ba56-1c17678203b4" />
+<br><br>
+<img width="800" height="700" alt="sc2" src="https://github.com/user-attachments/assets/7a96ae87-3024-498b-9890-839048fa7392" />
 <br><br>
 After learning the foundamentals of Python and the Gemini API, I rebuilt it with Google AI Studio with better UI and an AI agent layer added on top.
 <br><br>
 
-<img width="400" height="350" alt="sc3" src="https://github.com/user-attachments/assets/a2cf1107-c7f9-4592-82f5-0bf848616e6b" />
-<img width="400" height="350" alt="sc4" src="https://github.com/user-attachments/assets/42a02c9e-e6a4-43e2-82d7-3c22a9c64d24" />
+<img width="850" height="650" alt="sc3" src="https://github.com/user-attachments/assets/a2cf1107-c7f9-4592-82f5-0bf848616e6b" />
+<br><br>
+<img width="800" height="700" alt="sc4" src="https://github.com/user-attachments/assets/42a02c9e-e6a4-43e2-82d7-3c22a9c64d24" />
 
 <br><br>
 
@@ -44,22 +46,24 @@ After learning the foundamentals of Python and the Gemini API, I rebuilt it with
 
 ## Run Locally
 
-**Prerequisites:** Node.js (Download at <a href="https://nodejs.org/en/download">Node.js</a>)
+**Prerequisites:** <a href="https://nodejs.org/en/download">Node.js</a>
 <br><br>
-Inside the terminal, type:
+Install dependencies:
 ```
 npm install
 ```
 
-Create a `.env` file:
+Create a `.env` file in the project root:
 ```
 GEMINI_API_KEY="your-own-key-here"
 APP_URL="http://localhost:####"
 ```
-<img width="450" height="150" alt="sc5" src="https://github.com/user-attachments/assets/a0966cde-feaf-4290-b07e-f3e1121d9d29" />
-
+<img width="700" height="250" alt="sc5" src="https://github.com/user-attachments/assets/a0966cde-feaf-4290-b07e-f3e1121d9d29" />
 <br><br>
-You don't necessarily need an API key but the AI assistant will be unavailable without one.
+Get a free Gemini API key at aistudio.google.com
+<br>
+Running without an API key will disable the AI assistant
+
 <br><br>
 <img width="450" height="325" alt="sc6" src="https://github.com/user-attachments/assets/6488067d-947d-4dc7-a08c-e5b8842dbc69" />
 
